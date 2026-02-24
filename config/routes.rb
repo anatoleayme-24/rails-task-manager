@@ -11,4 +11,11 @@ Rails.application.routes.draw do
 
   # Defines the root path route ("/")
   # root "posts#index"
+  get "tasks/new", to: "tasks#new"
+  get "tasks",     to: "tasks#index"
+  get "tasks/:id", to: "tasks#show"
+  post "tasks",    to: "tasks#create"
 end
+
+# GET the restaurant creation form = 1 request
+# POST the parameters to create a new restaurant = 1 request
